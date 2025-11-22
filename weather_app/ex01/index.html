@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header class="app-bar">
+    <input type="text" id="search" placeholder="Search location">
+    <button class="geo-btn">📍</button>
+</header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="content-area">
+        <div class="tab-panel active" data-panel="currently">Currently</div>
+        <div class="tab-panel" data-panel="today">Today</div>
+        <div class="tab-panel" data-panel="weekly">Weekly</div>
+    </main>
+
+    <!-- BOTTOM BAR -->
+    <nav class="bottom-bar">
+        <div class="tab active" data-tab="currently">⏱️<br>Currently</div>
+        <div class="tab" data-tab="today">📅<br>Today</div>
+        <div class="tab" data-tab="weekly">📆<br>Weekly</div>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+</html>

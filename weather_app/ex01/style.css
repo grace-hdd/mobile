@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* TOP BAR */
+.app-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #ff00c861;
+    color: white;
+}
+
+.app-bar input {
+    width: 75%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.geo-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #ff00c857;
+}
+
+/* MAIN CONTENT */
+#content-area {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+
+.tab-panel {
+    width: 100%;
+    flex-shrink: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}
+
+.tab-panel.active {
+    display: flex;
+}
+
+/* BOTTOM BAR */
+.bottom-bar {
+    display: flex;
+    justify-content: space-around;
+    background: #ff00c861;
+    padding: 10px 0;
+    border-top: 1px solid #ccc;
+}
+
+.tab {
+    text-align: center;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.tab.active {
+    font-weight: bold;
+    color: #000000;
+}
